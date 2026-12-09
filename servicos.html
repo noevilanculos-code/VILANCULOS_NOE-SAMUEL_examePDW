@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços | Nova Print</title>
+  <link rel="icon" href="img/simbolo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img id="logo" src="img/logo.svg" alt="Logótipo da Nova Print"></a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <div class="barra"><div class="azul"></div><div class="magenta"></div><div class="amarelo"></div><div class="preto"></div></div>
+
+  <main>
+    <h1>Serviços e preços</h1>
+
+    <section>
+      <p>Preços em meticais (MT), para o formato A4. O formato A3 custa o dobro.</p>
+      <table>
+        <thead>
+          <tr><th>Serviço</th><th>O que inclui</th><th>Preço (MT)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Fotocópia</td><td>Preto e branco, por página</td><td>3</td></tr>
+          <tr><td>Impressão a preto e branco</td><td>Por página</td><td>5</td></tr>
+          <tr><td>Impressão a cores</td><td>Por página</td><td>15</td></tr>
+          <tr><td>Plastificação</td><td>Por folha</td><td>40</td></tr>
+          <tr><td>Encadernação em espiral</td><td>Até 100 folhas, com capa transparente</td><td>120</td></tr>
+          <tr><td>Cartões de visita</td><td>100 unidades, frente e verso</td><td>800</td></tr>
+          <tr><td>Design gráfico</td><td>Logótipo, cartaz, flyer ou convite</td><td>a partir de 1500</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="simulador">
+      <h2>Simulador de orçamento</h2>
+      <div class="campos">
+        <div>
+          <label for="servico">Serviço</label>
+          <select id="servico">
+            <option value="5">Impressão a preto e branco</option>
+            <option value="15">Impressão a cores</option>
+            <option value="3">Fotocópia</option>
+            <option value="40">Plastificação</option>
+            <option value="120">Encadernação em espiral</option>
+          </select>
+        </div>
+        <div>
+          <label for="formato">Formato</label>
+          <select id="formato">
+            <option value="1">A4</option>
+            <option value="2">A3 (o dobro do preço)</option>
+          </select>
+        </div>
+        <div>
+          <label for="prazo">Prazo</label>
+          <select id="prazo">
+            <option value="1">Normal</option>
+            <option value="1.5">Urgente (+50%)</option>
+          </select>
+        </div>
+        <div>
+          <label for="quantidade">Quantidade</label>
+          <input type="number" id="quantidade" min="1" placeholder="Ex.: 50">
+        </div>
+      </div>
+      <p>Desconto de 10% a partir de 100 unidades.</p>
+      <button type="button" id="calcular">Calcular orçamento</button>
+      <button type="button" id="limpar" class="botao-contorno">Limpar</button>
+      <p id="resultado"></p>
+    </section>
+  </main>
+
+  <div class="barra"><div class="azul"></div><div class="magenta"></div><div class="amarelo"></div><div class="preto"></div></div>
+  <footer>
+    <p>&copy; 2026 Nova Print | Gráfica, Reprografia e Design</p>
+    <p>Site feito por Noé Samuel Vilanculos</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

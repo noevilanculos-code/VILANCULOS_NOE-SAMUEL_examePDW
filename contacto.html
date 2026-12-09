@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Nova Print</title>
+  <link rel="icon" href="img/simbolo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img id="logo" src="img/logo.svg" alt="Logótipo da Nova Print"></a>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <div class="barra"><div class="azul"></div><div class="magenta"></div><div class="amarelo"></div><div class="preto"></div></div>
+
+  <main>
+    <h1>Contacto</h1>
+
+    <div id="contacto-grelha">
+      <section id="info">
+        <h2>Fale connosco</h2>
+        <p><strong>Endereço:</strong> Matacuane, Beira</p>
+        <p><strong>Telefone:</strong> 84 722 0016</p>
+        <p><strong>Email:</strong> novaprint@gmail.com</p>
+        <h3>Horário</h3>
+        <ul>
+          <li>Segunda a sexta: 7h30 às 18h00</li>
+          <li>Sábado: 8h00 às 13h00</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Peça o seu orçamento</h2>
+        <!-- novalidate: o navegador não valida, quem valida é o nosso JavaScript -->
+        <form id="form-contacto" action="contacto.html" method="get" novalidate>
+          <div>
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="O seu nome" required>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="nome@gmail.com" required>
+          </div>
+          <div>
+            <label for="telefone">Telefone (9 dígitos)</label>
+            <input type="tel" id="telefone" name="telefone" maxlength="9" placeholder="841234567" required>
+          </div>
+          <div>
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" required>
+              <option value="">Escolha...</option>
+              <option>Impressão e cópias</option>
+              <option>Design gráfico</option>
+              <option>Outro assunto</option>
+            </select>
+          </div>
+          <div>
+            <label for="data">Data em que precisa do trabalho</label>
+            <input type="date" id="data" name="data" required>
+          </div>
+          <div class="largo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva o que precisa" required></textarea>
+          </div>
+          <div class="largo">
+            <button type="submit">Enviar mensagem</button>
+            <p id="aviso"></p>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <div class="barra"><div class="azul"></div><div class="magenta"></div><div class="amarelo"></div><div class="preto"></div></div>
+  <footer>
+    <p>&copy; 2026 Nova Print | Gráfica, Reprografia e Design</p>
+    <p>Site feito por Noé Samuel Vilanculos</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
